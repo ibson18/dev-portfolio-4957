@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio — développeur Java, Python et Android." />
+  <title>Adama Diallo — Développeur Java · Python · Android</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top">adama.dev</a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeToggle" class="icon-btn" type="button" aria-label="Basculer le thème sombre / clair">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ===== Hero ===== -->
+    <section class="hero reveal">
+      <p class="eyebrow">Développeur full-stack — Abidjan / remote</p>
+      <h1>Java · Python · Android</h1>
+      <p class="lead">Je conçois des API robustes, des pipelines de données et des applications mobiles natives. Huit ans d’expérience, du backend bancaire aux apps grand public.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projets">Voir mes projets</a>
+        <a class="btn btn-ghost" href="https://github.com/votre-compte" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </section>
+
+    <!-- ===== Compétences ===== -->
+    <section id="competences" class="reveal">
+      <h2>Compétences</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Backend</h3>
+          <ul class="chips">
+            <li>Java 21</li><li>Spring Boot</li><li>Python</li><li>FastAPI</li><li>PostgreSQL</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Mobile</h3>
+          <ul class="chips">
+            <li>Android</li><li>Kotlin</li><li>Jetpack Compose</li><li>Room</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>DevOps &amp; outils</h3>
+          <ul class="chips">
+            <li>Docker</li><li>GitHub Actions</li><li>Linux</li><li>Git</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projets filtrables ===== -->
+    <section id="projets" class="reveal">
+      <h2>Projets</h2>
+      <div class="filters" role="group" aria-label="Filtrer les projets">
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Tous</button>
+        <button class="filter-btn" type="button" data-filter="java" aria-pressed="false">Java</button>
+        <button class="filter-btn" type="button" data-filter="python" aria-pressed="false">Python</button>
+        <button class="filter-btn" type="button" data-filter="android" aria-pressed="false">Android</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-cat="java">
+          <h3>paygate-api</h3>
+          <p>API de paiement mobile-money : 2 M de transactions/mois, idempotence, webhooks et tableau de bord temps réel.</p>
+          <ul class="tags"><li>Java 21</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/votre-compte/paygate-api" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="python">
+          <h3>agri-etl</h3>
+          <p>Pipeline ETL météo et prix agricoles pour l’Afrique de l’Ouest : collecte quotidienne, nettoyage et entrepôt analytique.</p>
+          <ul class="tags"><li>Python</li><li>Pandas</li><li>Airflow</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/votre-compte/agri-etl" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="android">
+          <h3>marche-local</h3>
+          <p>Application de petites annonces pensée pour les zones à faible connectivité : mode hors-ligne et sync différée.</p>
+          <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Room</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/votre-compte/marche-local" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="java">
+          <h3>batch-core</h3>
+          <p>Moteur de traitements batch bancaires : 500 000 écritures/nuit, reprise sur erreur et audit complet.</p>
+          <ul class="tags"><li>Java</li><li>Spring Batch</li><li>Oracle</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/votre-compte/batch-core" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="python">
+          <h3>credit-scoring</h3>
+          <p>API de scoring crédit pour microfinance : modèle explicable, monitoring de dérive et documentation OpenAPI.</p>
+          <ul class="tags"><li>Python</li><li>scikit-learn</li><li>FastAPI</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/votre-compte/credit-scoring" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="android">
+          <h3>stock-offline</h3>
+          <p>Inventaire hors-ligne pour boutiques : scan de codes-barres, alertes de seuil et export CSV.</p>
+          <ul class="tags"><li>Kotlin</li><li>SQLite</li><li>CameraX</li></ul>
+          <div class="card-links">
+            <a href="https://github.com/votre-compte/stock-offline" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="reveal">
+      <h2>Contact</h2>
+      <p class="lead">Un projet, une mission, une question ?</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:adama@example.com">✉️ adama@example.com</a>
+        <a class="btn btn-ghost" href="https://github.com/votre-compte" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/votre-profil" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Adama Diallo — site statique hébergé sur GitHub Pages.</p>
+      <a href="#top">↑ Haut de page</a>
+    </div>
+  </footer>
+</body>
+</html>
